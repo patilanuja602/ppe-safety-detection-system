@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Logs
+*.log
+
+# Runtime outputs
+runtime/
+violations/
+snapshots/
+
+# Models
+*.pt
+*.onnx
+*.engine
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Cache
+.cache/
+
+# MinIO
+minio_data/
+
+# Videos
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+
+# Jupyter
+.ipynb_checkpoints/

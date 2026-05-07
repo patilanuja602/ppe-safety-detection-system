@@ -1,0 +1,45 @@
+model:
+  path: models/hexmon_yolov8m_ppe.pt
+  confidence_threshold: 0.45
+  iou_threshold: 0.45
+  device: auto
+  fps_limit: 8
+  imgsz: 640
+  half: auto
+  worker_queue_size: 2
+bytetrack:
+  track_buffer: 180
+  reid_window_seconds: 30
+violation:
+  timer_threshold_seconds: 30
+  cooldown_seconds: 300
+minio:
+  endpoint: localhost:9000
+  access_key: minioadmin
+  secret_key: minioadmin
+  bucket: ppe-violations
+  secure: false
+  retention_days: 30
+backend:
+  url: http://localhost:8000/violations
+  timeout_seconds: 5
+cameras:
+- id: cam_02
+  name: Camera 2 - Zone B
+  source: videos/video2.mp4
+  active: true
+  zones:
+  - id: zone_b
+    name: Zone B - Workshop
+    polygon:
+    - - 0
+      - 0
+    - - 1280
+      - 0
+    - - 1280
+      - 720
+    - - 0
+      - 720
+    required_ppe:
+    - helmet
+    - vest

@@ -1,0 +1,27 @@
+# PPE Safety Pipeline — Requirements
+# Python 3.10.12 | Ubuntu 22.04 | CPU-only
+
+# Core CV + ML
+ultralytics>=8.2.0          # YOLO v8 + ByteTrack built-in
+opencv-python>=4.9.0        # frame reading, drawing
+numpy>=1.24.0
+huggingface-hub>=0.23.0     # loading hf:// model weights
+lap>=0.5.12                 # ByteTrack assignment dependency
+
+# API / Backend
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.0.0
+requests>=2.31.0
+
+# Dashboard
+streamlit>=1.36.0
+
+# Storage
+minio>=7.2.0
+
+# Config
+pyyaml>=6.0
+
+# Utilities
+python-multipart>=0.0.9     # for FastAPI file uploads if needed
